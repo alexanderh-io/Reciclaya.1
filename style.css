@@ -1,0 +1,152 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL Y TIPOGRAFÍA
+   ========================================= */
+:root {
+    --emerald-primary: #059669;
+    --emerald-hover: #047857;
+    --emerald-light: #10b981;
+    --slate-dark: #0f172a;
+    --slate-text: #475569;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+::selection {
+    background-color: var(--emerald-light);
+    color: #ffffff;
+}
+
+/* =========================================
+   BARRA DE NAVEGACIÓN (EFECTO CRISTAL)
+   ========================================= */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* =========================================
+   SECCIÓN HERO Y COMPONENTES DESTACADOS
+   ========================================= */
+.text-gradient {
+    background: linear-gradient(to right, #059669, #14b8a6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-primary {
+    background-color: var(--emerald-primary);
+    color: #ffffff;
+    box-shadow: 0 10px 15px -3px rgba(5, 150, 105, 0.25);
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--emerald-hover);
+    transform: translateY(-2px);
+}
+
+.hero-card {
+    box-shadow: 0 25px 50px -12px rgba(226, 232, 240, 0.85);
+}
+
+/* =========================================
+   TARJETAS DE PASOS Y PESTAÑAS DE ROL
+   ========================================= */
+.tab-btn {
+    color: #475569;
+    transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+    color: #0f172a;
+}
+
+.tab-btn.active {
+    background-color: #ffffff;
+    color: #0f172a;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.step-card {
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.step-number {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: 3rem;
+    font-weight: 900;
+    color: #f1f5f9;
+    line-height: 1;
+    user-select: none;
+}
+
+/* =========================================
+   FILTROS Y TARJETAS DE PUNTOS DE RECOJO
+   ========================================= */
+.filter-btn {
+    background-color: #f1f5f9;
+    color: #334155;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: #e2e8f0;
+}
+
+.filter-btn.active {
+    background-color: var(--slate-dark);
+    color: #ffffff;
+}
+
+.point-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.point-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px -5px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================================
+   FORMULARIO DE CONTACTO Y REDES
+   ========================================= */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+    font-size: 0.875rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+    border-color: var(--emerald-light);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+.social-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    background-color: rgba(4, 120, 87, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--emerald-hover);
+}
